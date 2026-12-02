@@ -39,4 +39,4 @@ Use the Supabase project URL and anon/publishable key in the local environment f
 
 ## Current status
 
-The repository contains the UI shell, environment template, and draft schema only. It contains no client records and is not connected to Supabase or Vercel.
+The repository now contains the first functional review workspace, synthetic in-memory demo, Supabase Auth/data adapters, CSV import staging, and a second draft migration. No database migration or deployment was performed. Read `docs/STAGING_SETUP.md` for implementation boundaries, security findings, and exact staging setup/verification steps. Import candidates are never automatically promoted or merged.
