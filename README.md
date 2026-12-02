@@ -4,7 +4,7 @@ A secure client and policy review workspace for Premier Synergy Financial.
 
 ## Current state
 
-This repository contains the first review workspace and two **draft** Supabase migrations. It includes fictional demo people and policies only. No migrations have been applied by this implementation; no Supabase project or deployment has been connected.
+This repository contains the first review workspace and two **draft** Supabase migrations. It includes fictional demo people and policies only. No migrations have been applied by this implementation and no Supabase project has been connected. Vercel hosting configuration is included for deploying the synthetic demo.
 
 **Repository visibility:** GitHub currently reports this repository as public. Keep live client data, document exports, environment files, and credentials out of this repository. Make the repository private before connecting it to live client data.
 
@@ -33,6 +33,8 @@ npm run test:e2e
 Browser tests use installed Microsoft Edge, desktop/mobile viewports, and two localhost Vite servers. On systems without Edge, install a Playwright browser and adjust `channel` in `playwright.config.js`. No real credentials or external database are used in the tests. Database/RLS integration still needs staging validation; see `docs/STAGING_SETUP.md`.
 
 ## Important
+
+- Vercel uses the Vite preset, `npm ci`, `npm run build`, and the `dist` output directory. Leave both Supabase environment variables unset for the hosted synthetic demo. Deployment does not execute the SQL migrations. Local environment files, test artifacts, documents, and draft SQL are excluded from CLI uploads by `.vercelignore`.
 
 - Use a separate Supabase project and Vercel project for PSF.
 - Never commit `.env.local`, service-role keys, client spreadsheets, or client documents.
