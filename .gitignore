@@ -1,5 +1,12 @@
 node_modules
 dist
+playwright-report
+test-results
+private-data
+*.csv
+*.xlsx
+*.xls
+*.pdf
 .env
 .env.*
 !.env.example

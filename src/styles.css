@@ -1,7 +1,7 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+/* System fonts keep internal workspace visits independent of third-party font requests. */
 
 :root {
-  font-family: "DM Sans", sans-serif;
+  font-family: "Segoe UI", sans-serif;
   color: #172435;
   background: #f5f7fb;
   font-synthesis: none;
