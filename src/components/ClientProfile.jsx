@@ -262,7 +262,7 @@ export default function ClientProfile({
               Private folder path
               <input
                 required
-                placeholder="/PSF/Client folder"
+                placeholder="/PremierSynergy/Client folder"
                 value={folder}
                 onChange={(e) => setFolder(e.target.value)}
                 maxLength={1000}

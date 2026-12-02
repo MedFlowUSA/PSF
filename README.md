@@ -1,4 +1,4 @@
-# PSF Client Review
+# PremierSynergy
 
 A secure client and policy review workspace for Premier Synergy Financial.
 

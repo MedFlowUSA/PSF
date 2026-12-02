@@ -1,4 +1,9 @@
 /* Review workflow additions to the starter layout. */
+.brand strong {
+  font-family: inherit;
+  font-size: 14px;
+  letter-spacing: -0.03em;
+}
 button,
 .primary-button {
   transition:

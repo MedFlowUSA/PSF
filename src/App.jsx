@@ -193,7 +193,7 @@ export default function App() {
   if (!authChecked || loading)
     return (
       <main className="auth-panel">
-        <h1>PSF Client Review</h1>
+        <h1>PremierSynergy</h1>
         <p role="status">Loading workspace…</p>
       </main>
     );
@@ -253,10 +253,10 @@ export default function App() {
   return (
     <div className="app-shell">
       <aside className="sidebar">
-        <a className="brand" href="#/queue">
+        <a className="brand" href="#/queue" aria-label="PremierSynergy home">
           <span className="brand-mark">P</span>
           <span>
-            <strong>PSF</strong>
+            <strong>PremierSynergy</strong>
             <small>CLIENT REVIEW</small>
           </span>
         </a>
